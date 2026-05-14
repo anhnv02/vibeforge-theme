@@ -1,0 +1,5 @@
+.DS_Store
+themes/.DS_Store
+*.vsix
+*.tgz
+node_modules/

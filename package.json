@@ -1,0 +1,67 @@
+{
+  "name": "vibeforge-theme",
+  "displayName": "VibeForge Theme",
+  "description": "A polished dark VS Code theme for modern vibe coding workflows.",
+  "version": "0.0.1",
+  "publisher": "anhnv",
+  "icon": "assets/vibeforge-icon.png",
+  "files": [
+    "assets/vibeforge-icon.png",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE.md",
+    "Screenshots/vibeforge-core.png",
+    "Screenshots/vibeforge-aurora.png",
+    "Screenshots/vibeforge-ember.png",
+    "themes/vibeforge-core.json",
+    "themes/vibeforge-aurora.json",
+    "themes/vibeforge-ember.json"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "VibeForge Core",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vibeforge-core.json"
+      },
+      {
+        "label": "VibeForge Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vibeforge-aurora.json"
+      },
+      {
+        "label": "VibeForge Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vibeforge-ember.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anhnv02/vibeforge-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anhnv02/vibeforge-theme/issues"
+  },
+  "homepage": "https://github.com/anhnv02/vibeforge-theme#readme",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "vibe coding",
+    "ai coding",
+    "vibeforge",
+    "vscode"
+  ],
+  "author": "Anhnv",
+  "license": "ISC",
+  "type": "commonjs"
+}
